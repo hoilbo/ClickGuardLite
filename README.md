@@ -19,7 +19,8 @@
 2. 打开终端，输入 `bash` 和一个空格，把解压目录中的 `Install.command` 拖入终端，回车。无需 sudo。若提示安装 Apple 命令行工具，完成后再运行一次。
 3. 在系统设置的隐私与安全性中允许 **ClickGuardLite** 使用辅助功能。
 4. 命令重启软件
-```pkill -x HBGuardLite
+```
+pkill -x HBGuardLite
 sleep 1
 open "$HOME/Applications/ClickGuardLite.app"
 ```
