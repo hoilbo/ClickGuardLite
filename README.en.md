@@ -2,6 +2,10 @@
 
 [中文说明](README.md) · [Download source](https://github.com/hoilbo/ClickGuardLite/archive/refs/heads/main.zip)
 
+## About
+
+ClickGuardLite was developed with assistance from Codex and tried on a MacBook Pro with an M2 Pro chip.
+
 ClickGuardLite helps when a Magic Trackpad sits below a keyboard in a laptop-style tray. Typing temporarily suppresses new left and right clicks across **all mice and trackpads** in your Mac session. Pointer movement, scrolling and existing drags remain available. It cannot distinguish a palm from an intentional click.
 
 ## Install and test
@@ -13,6 +17,26 @@ ClickGuardLite helps when a Magic Trackpad sits below a keyboard in a laptop-sty
 5. Optionally paste [Toggle.sh](Toggle.sh) into a **Run Shell Script** action in Shortcuts. Choose zsh and leave administrator access off.
 
 Key down, repeat and release reset the timer. Modifier-only input and secure text fields may behave differently. If a key does not repeat, the timer can expire while it is held. To stop the app from Terminal run `pkill -TERM -U "$(id -u)" -x HBGuardLite`.
+
+## Where to find the app
+
+To keep installation privileges to a minimum, the installer uses `~/Applications`, the Applications folder inside your home directory. The Applications shortcut in the Finder sidebar usually opens the shared folder `/Applications`. Installing the app requires no `sudo`. Accessibility permission is a separate requirement for filtering clicks.
+
+**Finder**
+
+1. Open Finder and press **Command + Shift + G** to open Go to Folder.
+2. Enter `~/Applications`, including the leading tilde, and press Return.
+3. Double-click **ClickGuardLite.app** to launch it. Finder may hide the .app extension.
+
+**Terminal**
+
+Run this command to reveal and select the app in Finder.
+
+```sh
+open -R "$HOME/Applications/ClickGuardLite.app"
+```
+
+If you move the app, update its launch path in [Toggle.sh](Toggle.sh) and in your Shortcuts action.
 
 ## Privacy and removal
 

@@ -5,26 +5,52 @@
 [English guide](README.en.md) · [版本记录](CHANGELOG.md) · [下载源码](https://github.com/hoilbo/ClickGuardLite/archive/refs/heads/main.zip)
 
 ## 关于
-代码为Codex在MacBook Pro M2Pro笔记本开发适用。
 
-把妙控键盘和妙控板放进 3D 打印底座，能得到类似 MacBook 的布局。
+ClickGuardLite 是一款由 Codex 辅助开发的 macOS 菜单栏工具，已在搭载 M2 Pro 芯片的 MacBook Pro 上试用。
 
-打字时手掌却可能碰到妙控板，ClickGuardLite 会在按键后短暂拦截新点击，让你继续在原处输入。
+把妙控键盘（Magic Keyboard）和妙控板（Magic Trackpad）装进 3D 打印底座，就能获得类似 MacBook 的布局。打字时，手掌偶然碰到妙控板，可能让输入光标跳到另一行。
 
+每次按下或松开按键，ClickGuardLite 都会短暂拦截新的左右键点击，同时保留指针移动和滚动功能。这样即使手掌碰到妙控板，你也能继续在原处输入。
 
 ## 安装
 
-
-1. 下载并解压源码，
+1. 下载并解压源码。
 2. 打开终端，输入 `bash` 和一个空格，把解压目录中的 `Install.command` 拖入终端，回车。无需 sudo。若提示安装 Apple 命令行工具，完成后再运行一次。
 3. 在系统设置的隐私与安全性中允许 **ClickGuardLite** 使用辅助功能。
-4. 命令重启软件
-```
+4. 如需重启应用，在终端执行以下命令。
+
+```sh
 pkill -x HBGuardLite
 sleep 1
 open "$HOME/Applications/ClickGuardLite.app"
 ```
 
+## 安装位置
+
+为了遵循最小权限原则，安装脚本将 ClickGuardLite 放在当前用户的应用程序目录 `~/Applications`。其中 `~` 代表你的个人主目录。安装应用无需使用 `sudo`，首次运行时仍需单独授予辅助功能权限。
+
+| 路径 | 用途 |
+| --- | --- |
+| `~/Applications` | 当前用户的应用程序目录，ClickGuardLite 安装在这里 |
+| `/Applications` | 系统公共应用程序目录，通常从访达侧边栏的“应用程序”进入 |
+
+### 如何找到已安装的应用
+
+**通过访达（Finder）**
+
+1. 打开访达，按下 **Command + Shift + G**，打开“前往文件夹”。
+2. 输入 `~/Applications`（保留开头的 `~`），按回车。
+3. 双击 **ClickGuardLite.app** 即可启动。访达隐藏扩展名时，应用显示为 **ClickGuardLite**。
+
+**通过终端（Terminal）**
+
+运行以下命令，访达会打开安装目录并选中应用。
+
+```sh
+open -R "$HOME/Applications/ClickGuardLite.app"
+```
+
+> 如果使用随附的快捷指令，请保留默认安装位置。移动应用后，需要同步更新 [Toggle.sh](Toggle.sh) 中的启动路径和快捷指令里的脚本。
 
 ## 使用和验证
 
