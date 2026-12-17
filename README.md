@@ -41,9 +41,9 @@ open "$HOME/Applications/ClickGuardLite.app"
 
 在备忘录写两行字，将插入点放在末尾。边连续输入边轻点第一行。指针应能移动，文字应继续追加在末尾。停止输入超过所选时长，再点第一行应能正常定位。若有意点击也被拦截，可先试“适中”。
 
-## 快捷指令一键开关
+## 快捷指令一键开关（可选）
 
-在 Mac 快捷指令中新建指令，添加 **Run Shell Script（运行 Shell 脚本）**，选择 /bin/zsh，复制 [Toggle.sh](Toggle.sh) 全文。Text 动作只会显示代码。若系统提示，请在快捷指令的设置中检查脚本权限。无需管理员权限。每次运行会在启动与退出间切换。也可直接打开应用，无需配置快捷指令。
+在 Mac 快捷指令中新建指令，添加 **Run Shell Script（运行 Shell 脚本）**，选择 /bin/zsh，复制 [Toggle.sh](Toggle.sh) 全文。
 
 
 
