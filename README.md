@@ -6,7 +6,9 @@
 
 ## 关于
 代码为Codex在MacBook Pro M2Pro笔记本开发适用。
+
 把妙控键盘和妙控板放进 3D 打印底座，能得到类似 MacBook 的布局。
+
 打字时手掌却可能碰到妙控板，ClickGuardLite 会在按键后短暂拦截新点击，让你继续在原处输入。
 
 
